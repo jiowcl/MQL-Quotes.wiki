@@ -31,3 +31,9 @@ Push a Symbol `EURUSD` and `USDJPY`.
 <pre>
 AllowSymbols = EURUSD,USDJPY
 </pre>
+
+Push a Symbol by MarketWatch window.
+
+<pre>
+OnlyInMarketWatch = true
+</pre>
