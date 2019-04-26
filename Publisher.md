@@ -1,4 +1,4 @@
-# Publisher Optins
+# Publisher Optins for MT4
 
 | Properties | Description |
 | --- | --- |
