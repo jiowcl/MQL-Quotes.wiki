@@ -20,6 +20,12 @@
 
 # Example
 
+Bind a IP address for MT4 login under Cloud Computer IP address `172.6.50.1`.
+
+<pre>
+Server = tcp://172.6.50.1:5559
+</pre>
+
 Push a Symbol `EURUSD`.
 
 <pre>
