@@ -37,3 +37,9 @@ Push a Symbol by MarketWatch window.
 <pre>
 OnlyInMarketWatch = true
 </pre>
+
+If the MarketWatch window displays the Symbol EURUSD, USDJPY, USDCHF, EURJPY, the equivalent is as follows:
+
+<pre>
+AllowSymbols = EURUSD,USDJPY,USDCHF,EURJPY
+</pre>
