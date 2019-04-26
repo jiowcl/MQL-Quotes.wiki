@@ -17,3 +17,17 @@
 | `Ask`    | Double  | Ask price |
 | `Bid`    | Double  | Bid price |
 | `Spread` | Integer | Spread value in points |
+
+# Example
+
+Push a Symbol `EURUSD`.
+
+<pre>
+AllowSymbols = EURUSD
+</pre>
+
+Push a Symbol `EURUSD` and `USDJPY`.
+
+<pre>
+AllowSymbols = EURUSD,USDJPY
+</pre>
