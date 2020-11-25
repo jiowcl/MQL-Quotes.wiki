@@ -1,4 +1,4 @@
-# Publisher Optins for MT4
+# Publisher Optins for MT4/MT5
 
 | Properties | Description |
 | --- | --- |
@@ -20,7 +20,7 @@
 
 # Example
 
-Bind a IP address for MT4 login under Cloud Computer IP address `172.6.50.1`.
+Bind a IP address for MT4/MT5 login under Cloud Computer IP address `172.6.50.1`.
 
 <pre>
 Server = tcp://172.6.50.1:5559
