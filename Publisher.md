@@ -1,12 +1,13 @@
 # Publisher Optins for MT4/MT5
 
-| Properties | Description |
-| --- | --- |
-| `Server`                  | Bind the Publisher server IP address |
-| `ServerDelayMilliseconds` | Push the order to subscriber delay milliseconds |
-| `ServerReal`              | Under real server |
-| `AllowSymbols`            | Allow trading Symbols |
-| `OnlyInMarketWatch`       | Only push symbols in market watch |
+| Properties | Default Value | Description |
+| --- | --- | --- |
+| `Server`                  | tcp://*:5559 | Bind the Publisher server IP address |
+| `ServerDelayMilliseconds` | 300 | Push the order to subscriber delay milliseconds |
+| `ServerReal`              | false | Under real server |
+| `AllowSymbols`            | | Allow trading Symbols |
+| `OnlyInMarketWatch`       | true | Only push symbols in market watch |
+| `DebugOutput`             | true | Debug Output Message |
 
 # Publisher Response
 
